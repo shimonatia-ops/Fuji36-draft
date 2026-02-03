@@ -1,12 +1,12 @@
-import { useNavigate } from 'react-router-dom'
+//import { useNavigate } from 'react-router-dom'
 import './App.css'
 
 export default function AboutPage() {
-  const navigate = useNavigate()
+  /*const navigate = useNavigate()
 
   const handleLoginClick = () => {
     navigate('/login', { state: { from: window.location.pathname } })
-  }
+  }*/
 
   return (
     <div className="page-container">
